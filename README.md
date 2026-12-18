@@ -1,21 +1,21 @@
 # Adel Assem
 
-### Frontend-Focused Software Engineer | React.js, Next.js & TypeScript
+### Software Engineering & IT Manager | React.js, Next.js & TypeScript | ERP, Automation & AI-Driven Digital Transformation
 
-Software Engineer based in **Riyadh, Saudi Arabia**, currently working as a **Software Developer / IT Operations Engineer at Mahran Logistics**.
+Software Engineering and IT Manager based in **Riyadh, Saudi Arabia**, currently leading software and information technology at **Mahran Logistics**.
 
-I build responsive, maintainable web applications and business systems with a strong frontend focus, backed by full-stack JavaScript, REST API integration, authentication workflows, testing, debugging, and production issue resolution.
+I combine years of hands-on software development with technology leadership: overseeing business systems, evaluating digital projects for value and cost, automating operations and fleet workflows, consolidating company systems into one integrated ERP, and driving company-wide adoption of AI tools.
 
 ## Core stack
 
 - **Frontend:** React.js, Next.js, TypeScript, JavaScript, Angular, Redux Toolkit, Tailwind CSS, Bootstrap
 - **Backend & APIs:** Node.js, Express.js, Django, Django REST Framework, REST APIs, GraphQL
 - **Data & access:** MongoDB, Mongoose, authentication, role-based access control (RBAC)
-- **Engineering:** reusable components, state management, API integration, software testing, performance analysis, production troubleshooting
+- **Leadership & delivery:** ERP consolidation, process automation, digital transformation, AI adoption, cost-aware technology evaluation, production troubleshooting
 
 ## Experience highlights
 
-- **Mahran Logistics** — Software Developer / IT Operations Engineer
+- **Mahran Logistics** — Software Engineering & IT Manager
 - **DrCode** — Front-end Developer (Next.js)
 - **Cyparta** — Front-end Developer (ReactJS)
 - **AITSP** — Front-end Developer
@@ -23,10 +23,10 @@ I build responsive, maintainable web applications and business systems with a st
 
 ## What I focus on
 
-- Production-ready React and Next.js interfaces
-- Clean component architecture and predictable state management
+- Production-ready React and Next.js applications and business systems
+- Integrated ERP and automation for operations and fleet workflows
 - Secure API integration, authentication, and permission-aware user flows
-- Debugging, performance improvements, and reliable delivery in real business environments
+- Practical AI adoption that improves team productivity and digital capability
 
 ## Connect
 
